@@ -1,0 +1,2429 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admissionenquiry.com</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="css/home.css">
+
+<style>
+.category-content {
+    display: none;
+}
+.category-content.active {
+    display: contents;
+}
+.modal {
+    z-index: 99999 !important;
+}
+
+.modal-backdrop {
+    z-index: 99998 !important;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="header-wrapper text-start">
+
+<div class="top-bar text-start">
+		<a href="distance_online.html">TOP UNIVERSITY</a>
+		<a href="distance_online.html">TOP DISTANCE EDUCATION</a>
+		<a href="distance_online.html">TOP COLLEGES</a>
+		<a href="distance_online.html">ALL UNIVERSITY & COLLEGES</a>
+		<a href="news_listing.html">NEWS</a>
+	</div>
+	<!-- Header -->
+	<header>
+		<div class="logo-box1">
+			<div class="logo">
+			🎓
+			</div>
+			<!-- TEXT -->
+			<div class="logo-text1">
+			<h1>
+			<span class="admission1">ADMISSION</span>
+			<span class="enquiry1">ENQUIRY</span>
+			</h1>
+			<div class="tagline1">LEADING ADMISSION PORTAL</div>
+			</div>
+		</div>
+<div class="text-center my-3">
+  <img src="images/admission_open2026-26.png" 
+       class="img-fluid" 
+       style="width:560px; height:80px;" 
+       alt="Admission Open">
+</div>
+		<div class="contact-info d-flex flex-column align-items-start gap-2">
+
+  <div class="info-box d-flex align-items-center gap-2">
+    <img src="https://img.icons8.com/ios-glyphs/30/009688/whatsapp.png" alt="WhatsApp">
+    <div><span>No.</span>  <small>+91-8510090951</small></div>
+  </div>
+
+  <div class="login-btn" data-bs-toggle="modal" data-bs-target="#loginModal">
+    👤 Login / Register
+  </div>
+
+  <!-- <div class="info-box d-flex align-items-center gap-2">
+    <img src="https://img.icons8.com/ios-glyphs/30/009688/whatsapp.png" alt="WhatsApp">
+    <div><span>Contact No.</span>  <small>+91-8510090951</small></div>
+  </div> -->
+
+		 </header>
+
+    <!-- Navigation -->
+    <nav id="mainmenu" class="mainmenu">
+		<!--================= Menu Toggle btn =================-->
+		<div class="menu-toggle">
+			<!--<div class="logo"><a href="/" class="logo-text"> <img src="/new-assets/img/kevalamonline_logo.png" width="180px" alt="logo"> </a></div>-->
+			<button type="button" id="menu-btn">
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+		</div>
+		<!--================= Menu Structure =================--> 
+		<div class="react-inner-menus d-flex gap-6 flex-wrap my-0">
+			<ul id="backmenu" class="react-menus home react-sub-shadow">
+				<li class="react-current-page"> <a href="home.html">HOME</a></li>
+				<li class="menu-item">
+					<a href="#" id="courseBtn" class="hash">COURSES ▾</a>
+
+					<div class="mega-menu" id="megaMenu">
+
+						<!-- LEFT MENU -->
+						<div class="left-menu has-sub"><span class="arrow "></span>
+							<ul class="sub-menu">
+									<li class="menu-active">
+										<a class="category1  active" data-cat="cat1">
+										Engineering
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat2">
+										Management 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat3">
+										Medical 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat4">
+										Nursing 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat5">
+										Pharmacy 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat6">
+										Paramedical 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat7">
+										Computer/ IT 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat8">
+										Law 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat9">
+										Agriculture 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat10">
+										Education 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat12">
+										Hospitality 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat13">
+										Yoga 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat14">
+										Research 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat15">
+										Design 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat16">
+										Science 
+										</a>
+									</li>
+									<li class="">
+										<a class="category1" data-cat="cat17">
+										Arts &amp; Social Science 
+										</a>
+									</li>
+															</ul>
+						</div>
+
+						<!-- RIGHT MENU -->
+						<div class="right-menu">
+							<div class="category-content active" id="cat1">
+								<!-- College By Degree -->
+								<div class="col">
+									<h4> College By Degree</h4>
+									<p>
+										<a href="course.html">
+											AME
+										</a>
+									</p>
+									<p>
+										<a href="course.html">
+											B.Tech
+										</a>
+									</p>
+									<p>
+											<a href="course.html">
+											B.Tech + M.Tech
+										</a>
+									</p>
+									<p>
+											<a href="course.html">
+											ITI Diploma
+										</a>
+									</p>
+									<p>
+											<a href="course.html">
+											M.Tech
+										</a>
+									</p>																					
+									<a href="viewall_course.html" class="view-all">
+										View All →
+									</a>
+								</div>
+
+								<!-- Top Colleges -->
+								<div class="col">
+									<h4> Top Colleges</h4>										
+									<a href="course.html" class="view-all hash">View All →</a>
+								</div>
+
+								<!-- Top Universities -->
+								<div class="col">
+									<h4>Top Universities</h4>
+									<p>
+										<a href="university.html">
+											Chirayu University
+										</a>
+									</p>
+																				<p>
+									<a href="university.html">
+											Krishna Mohan University
+										</a>
+									</p>
+																				<p>
+										<a href="university.html">
+											Om Sterling Global University (OSGU)
+										</a>
+									</p>
+																				<p>
+										<a href="university.html">
+											Radha Govind University
+										</a>
+									</p>
+																				<p>
+									<a href="university.html">
+											SAM Global University
+										</a>
+									</p>																				
+									<a href="university.html" class="view-all hash">View All →</a>
+								</div>
+
+							</div>
+							<div class="category-content " id="cat2">
+								<!-- College By Degree -->
+								<div class="col">
+									<h4> College By Degree</h4>
+
+									<p>
+										<a href="university.html">
+											B.Com
+										</a>
+									</p>
+									<p>
+										<a href="university.html">
+											BBA
+										</a>
+									</p>
+									<p>
+										<a href="university.html">
+											BBA + MBA
+										</a>
+									</p>
+									<p>
+										<a href="university.html">
+											BHM
+										</a>
+									</p>
+									<p>
+										<a href="university.html">
+											DBA
+										</a>
+									</p>																				
+								<a href="university.html">
+										View All →
+									</a>
+								</div>
+
+								<!-- Top Colleges -->
+								<div class="col">
+									<h4> Top Colleges</h4>									
+									<a href="course.html" class="view-all hash">View All →</a>
+								</div>
+
+								<!-- Top Universities -->
+								<div class="col">
+									<h4>Top Universities</h4>
+									<p>
+										<a href="university.html">
+											Chirayu University
+										</a>
+									</p>
+																				<p>
+										<a href="university.html">
+											Dr. D. Y. Patil Vidyapeeth
+										</a>
+									</p>
+																				<p>
+										<a href="university.html">
+											Mangalayatan University
+										</a>
+									</p>
+																				<p>
+										<a href="http://127.0.0.1:8000/university/noida-international-university">
+											Noida International University
+										</a>
+									</p>
+																				<p>
+										<a href="http://127.0.0.1:8000/university/om-sterling-global-university-hisar-haryana">
+											Om Sterling Global University (OSGU)
+										</a>
+									</p>
+																				
+									<a href="#" class="view-all hash">View All →</a>
+								</div>
+
+							</div>
+							<div class="category-content " id="cat3">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bams">
+														BAMS
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bds">
+														BDS
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bhms">
+														BHMS
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsms">
+														BSMS
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bums">
+														BUMS
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/medical" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/chirayu-university-bhopal-mp">
+														Chirayu University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/om-sterling-global-university-hisar-haryana">
+														Om Sterling Global University (OSGU)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat4">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/anm">
+														A.N.M
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc-nursing">
+														B.Sc. Nursing
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/diploma-nursing">
+														Diploma (Nursing)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/gnm">
+														G.N.M
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/msc-nursing">
+														M.Sc. Nursing
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/nursing" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat5">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/b-pharm">
+														B.Pharm
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/d-pharm">
+														D.Pharm
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/diploma-pharmacy">
+														Diploma (Pharmacy)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/m-pharm">
+														M.Pharm
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/pharmacy" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat6">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bhn">
+														BHN
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bmlt">
+														BMLT
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bott">
+														BOTT
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bpt">
+														BPT
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bxrt">
+														BXRT
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/paramedical" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat7">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/acca">
+														ACCA
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc-it-cs">
+														B.Sc (IT/CS)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bca">
+														BCA
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bca-mca-integrated">
+														BCA + MCA
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/certificate-computer-science-application">
+														Certificate in Computer Science &amp; Application
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/computer-it" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/dr-d-y-patil-vidyapeeth">
+														Dr. D. Y. Patil Vidyapeeth
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/mangalayatan-university-jabalpur-mp">
+														Mangalayatan University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/noida-international-university">
+														Noida International University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/om-sterling-global-university-hisar-haryana">
+														Om Sterling Global University (OSGU)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/parul-university-vadodara-gujarat">
+														Parul University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat8">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bcom-llb">
+														B.Com + LLB
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc-llb">
+														B.Sc + LLB
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/ba-llb">
+														BA + LLB
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bba-llb">
+														BBA + LLB
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/diploma-law">
+														Diploma (Law)
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/law" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+												<a href="university.html">
+														Om Sterling Global University (OSGU)
+													</a>
+												</p>
+																							<p>
+													<a href="university.html">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="university.html">
+														SAM Global University
+													</a>
+												</p>
+																							<p>
+													<a href="university.html">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat9">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="course.html">
+														B.Sc (AG)
+													</a>
+												</p>
+																							<p>
+													<a href="course.html">
+														Diploma (AG)
+													</a>
+												</p>
+																							<p>
+													<a href="course.html">
+														Diploma (AG) Lateral
+													</a>
+												</p>
+																							<p>
+													<a href="course.html">
+														M.Sc (AG)
+													</a>
+												</p>
+																					
+										<a href="course.html" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="course.html" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat10">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/b-ed">
+														B.Ed
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bped">
+														B.P.Ed
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bpes">
+														B.P.Es
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc-b-ed">
+														B.Sc + B.Ed
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/ba-b-ed">
+														BA + B.Ed
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/education" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/chirayu-university-bhopal-mp">
+														Chirayu University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat12">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bhm-course">
+														BHM
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bhmct-course">
+														BHMCT
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bttm">
+														BTTM
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/diploma-hotel-management">
+														Diploma in Hotel Management
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/mhmct-course">
+														MHMCT
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/hospitality" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/om-sterling-global-university-hisar-haryana">
+														Om Sterling Global University (OSGU)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat13">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc">
+														B.sc
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bnys-course">
+														BNYS
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/diploma-in-yoga">
+														Diploma in Yoga
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/dnys-course">
+														DNYS
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/msc">
+														M.Sc
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/yoga" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/om-sterling-global-university-hisar-haryana">
+														Om Sterling Global University (OSGU)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat14">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/phd-agriculture">
+														Ph.D (Agriculture)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/phd-arts-course">
+														Ph.D (Arts)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/phd-computer-application">
+														Ph.D (Computer Application)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/phd-education">
+														Ph.D (Education)
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/phd-law">
+														Ph.D (Law)
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/research" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat15">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/b-design-course">
+														B.Des
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc">
+														B.sc
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bachelor-in-fashion">
+														Bachelor in Fashion
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/diploma-in-fashion">
+														Diploma in Fashion
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/m-design-course">
+														M.Des
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/design" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sarvepalli-radhakrishnan-university-bhopal">
+														Sarvepalli Radhakrishnan University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat16">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsc">
+														B.sc
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/msc">
+														M.sc
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/pg-diploma">
+														PG Diploma
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/science" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/mangalayatan-university-jabalpur-mp">
+														Mangalayatan University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/noida-international-university">
+														Noida International University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/parul-university-vadodara-gujarat">
+														Parul University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							<div class="category-content " id="cat17">
+
+									<!-- College By Degree -->
+									<div class="col">
+										<h4> College By Degree</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/course-colleges/ba">
+														B.A
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/blib">
+														B.Lib
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/bsw">
+														BSW
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/journalism-mass-communication">
+														Journalism &amp; Mass Communication
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/course-colleges/ma">
+														M.A
+													</a>
+												</p>
+																					
+										<a href="http://127.0.0.1:8000/courses/arts-social-science" class="view-all">
+											View All →
+										</a>
+									</div>
+
+									<!-- Top Colleges -->
+									<div class="col">
+										<h4> Top Colleges</h4>
+
+										
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+									<!-- Top Universities -->
+									<div class="col">
+										<h4>Top Universities</h4>
+
+																																	<p>
+													<a href="http://127.0.0.1:8000/university/chirayu-university-bhopal-mp">
+														Chirayu University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/noida-international-university">
+														Noida International University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/parul-university-vadodara-gujarat">
+														Parul University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/radha-govind-university-jharkhand">
+														Radha Govind University
+													</a>
+												</p>
+																							<p>
+													<a href="http://127.0.0.1:8000/university/sam-global-university-bhopal-mp">
+														SAM Global University
+													</a>
+												</p>
+																					
+										<a href="#" class="view-all hash">View All →</a>
+									</div>
+
+								</div>
+							
+						</div>
+					</div>
+				</li>
+				<li class=""> <a href="/" class="react-current-page"> Abroad </a></li>
+				<li> <a href="/" class="react-current-page"> Workshop </a></li>
+				<li> <a href="news_listing.html"> News Update </a></li>
+				<li> <a href="blog.html"> Blog </a> </li>
+				<li class=""> <a href="Contact.html"> Contact </a></li>
+			</ul> 
+		</div>
+		
+		<div class="workshop-section" id="workshopSection">
+			<h2>Workshop</h2>
+			<table>
+			  <thead>
+				<tr>
+				  <th>#</th>
+				  <th>Name</th>
+				  <th>Date</th>
+				  <th>Venue</th>
+				  <th>Action</th>
+				</tr>
+			  </thead>
+			  <tbody>
+				<tr>
+				  <td>1</td>
+				  <td>AI &amp; Machine Learning</td>
+				  <td>15 Oct 2025</td>
+				  <td>Delhi</td>
+				  <td><a href="#">Register</a></td>
+				</tr>
+				<tr>
+				  <td>2</td>
+				  <td>Web Development Bootcamp</td>
+				  <td>20 Oct 2025</td>
+				  <td>Mumbai</td>
+				  <td><a href="#">Register</a></td>
+				</tr>
+			  </tbody>
+			</table>
+		</div>
+		
+	</nav>
+</div>
+<!-- header-wrapper closed -->
+
+<!-- .................................................... -->
+<!-- <section class="hero-banner container-fluid"> -->
+	<section class="hero-banner container-fluid bg-primary text-white py-5">
+  <div class="overlay"></div>
+
+<div class="hero-content container text-center text-white">
+    
+ <h2 class="welcome-text  text-center fw-bold">
+  Find Best Colleges in India
+</h2>
+   
+	<h1>Welcome to Admission Enquiry</h1>
+    <p class="sub-text">
+      Search top colleges, courses & admission details easily
+    </p>
+
+    <div class="search-box1">
+      <input type="text" placeholder="Search Institutes, Courses...">
+      <button><i class="fa fa-search"></i></button>
+    </div>
+
+    <div class="hero-buttons">
+      <a href="#" class="btn-primary">Explore Colleges</a>
+      <a href="#" class="btn-outline">Get Free Counselling</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Latest Updates -->
+<section class="latest_updates container-fluid">
+	<div class="updates">
+		<strong>Latest Updates:</strong>
+		<div class="marquee">
+		<span>
+		» VGU Online Releases Fee Structure 2025-26 &nbsp;&nbsp; 
+		» Dr. APJ Abdul Kalam University Admissions Open &nbsp;&nbsp; 
+		» New B.Sc Nursing Colleges Added
+		</span>
+		</div>
+	</div>
+</section>
+
+<!-- .....about -->
+<section class="about-section container-fluid py-5">
+    <h2>About www.admissionenquiry.com</h2>
+	<div class="description-box  mb-4">
+    <p> Admissionenquiry.com is a trusted and student-focused educational platform designed to simplify the journey of higher education for learners across India. In today’s fast-changing academic environment, students often face confusion while choosing the right college, university, and up-to-date educational information in one place.
+	Our platform helps students discover the best institutes, recognized degree programs, entrance tests, and career-oriented courses. We work with a wide network of reputed colleges and universities to ensure that students receive reliable and verified details regarding admissions, and career scope. By presenting information in a clear and structured manner, we enable students and parents to make informed academic decisions with confidence.
+.	</p>
+	</div>
+  <div class="about-alt-grid container">
+	
+		<div class="alt-card">
+            <div class="alt-icon bg1">🔍</div>
+            <h4>Best Institutes</h4>
+            <p>100 + college / universities in India.</p>
+        </div>
+        <div class="alt-card">
+            <div class="alt-icon bg2">🎓</div>
+            <h4>Recognized Degrees</h4>
+            <p>100 + UGC / council recognized courses.</p>
+        </div>
+        <div class="alt-card">
+            <div class="alt-icon bg3">📘</div>
+            <h4>Online Tests</h4>
+            <p>100 + online courses study material.</p>
+        </div>
+        <div class="alt-card">
+            <div class="alt-icon bg4">🏛️</div>
+            <h4>Trusted Platform</h4>
+            <p>2500 + satisfied  student india.</p>
+        </div>
+    </div>
+</section> 
+
+<!-- ...course.. -->
+<!-- <section class="course-hero-section container-fluid">
+	<div class="course-hero">
+	<h1>Explore top universities/courses</h1> -->
+	
+<section class="course-hero-section container-fluid py-5 bg-light">
+  <div class="course-hero text-center">
+    
+    <h1 class="fw-bold mb-3">
+      Explore Top Universities / Courses
+    </h1>
+
+	<div class="tabs">
+		<ul class="nav nav-pills justify-content-center mb-3" id="pills-tab" role="tablist">
+			
+			<!-- Top University -->
+			<!-- <li class="nav-item" role="presentation">
+				<button 
+					class="nav-link active rounded-pill px-4 py-2" 
+					id="university-tab" 
+					data-bs-toggle="pill" 
+					data-bs-target="#universityCourses" 
+					type="button">
+					Top University
+				</button>
+			</li> -->
+
+			<!-- Top Courses -->
+			<!-- <li class="nav-item" role="presentation">
+				<button 
+					class="nav-link rounded-pill px-4 py-2" 
+					id="courses-tab" 
+					data-bs-toggle="pill" 
+					data-bs-target="#topCourses" 
+					type="button">
+					Top Courses
+				</button>
+			</li> -->
+
+		</ul>
+	</div>
+
+	<div class="tab-content">
+
+		<!-- University Courses -->
+		<div class="tab-pane fade show active" id="universityCourses">
+			<div class="course-list">
+				<span>MBBS</span>
+				<span>Diploma (AG) Lateral</span>
+				<span>BDS</span>
+				<span>MDS</span>
+				<span>M.Lib(Distance)</span>
+				<span>MBA(Distance)</span>
+				<span>LLM</span>
+				<span>BAMS</span>
+				<span>Ph.D</span>
+				<span>B.Tech</span>
+				<span>M.Tech</span>
+				<span>MBA</span>
+				<span>LLB</span>
+				<span>LLM</span>
+			</div>
+		</div>
+
+		<!-- Top Courses -->
+		<div class="tab-pane fade" id="topCourses">
+			<div class="course-list">
+				<span>BAMS</span>
+				<span>BHMS</span>
+				<span>BDS</span>
+				<span>MDS</span>
+				<span>B.Sc Nursing</span>
+				<span>G.N.M</span>
+				<span>ANM</span>
+				<span>BPT</span>
+				<span>MPT</span>
+			</div>
+		</div>
+</div>	
+</div>
+	</section>
+
+<!-- ...====ads====== -->
+<!-- <section class="ads_page container-fluid">
+	<div class="ads"><h2>ADS</h2></div>
+	<div class="ad-box">
+	  <img src="https://images.wondershare.com/repairit/article/how-to-change-width-and-height-of-image-06.jpg" alt="">
+	</div>
+</section> -->
+<section class="ads_page container-fluid py-4 bg-light">
+  <div class="ads text-center mb-3">
+    <h2 class="fw-bold">ADS</h2>
+  </div>
+<!-- Ad Box -->
+  <div class="ad-box container text-center">
+    <img src="https://images.wondershare.com/repairit/article/how-to-change-width-and-height-of-image-06.jpg"
+         class="img-fluid rounded shadow"
+         alt="Ad Banner">
+  </div>
+</section>
+
+<!-- Top University & Colloges Section -->
+<section class="container-fluid py-5 bg-light">
+
+  <div class="section-title text-center mb-4">
+    <h2 class="fw-bold">Our Partner</h2>
+    <p class="text-muted">We collaborate with top universities & institutions</p>
+  </div>
+	<ul class="nav nav-pills justify-content-center mb-3" id="partnerTab">
+    
+		<li class="nav-item">
+			<button class="nav-link active rounded-pill px-4 py-2"
+				data-bs-toggle="pill"
+				data-bs-target="#universities">
+				Top Universities
+			</button>
+		</li>
+
+		<li class="nav-item">
+			<button class="nav-link rounded-pill px-4 py-2"
+				data-bs-toggle="pill"
+				data-bs-target="#colleges">
+				Top Colleges
+			</button>
+		</li>
+
+	</ul>
+
+	<!-- TYPE SLIDER -->
+    <div class="type-wrapper">
+
+        <button class="scroll-btn" onclick="scrollLeftBtn()">❮</button>
+
+        <div class="type-slider" id="typeSlider">
+            <button class="btn btn-success rounded-pill px-5 active">Type1</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type2</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type3</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type4</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type5</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type6</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type7</button>
+            <button class="btn btn-success rounded-pill px-5 py-2">Type8</button>
+        </div>
+
+        <button class="scroll-btn" onclick="scrollRightBtn()">❯</button>
+
+    </div>
+	
+	<!-- TAB CONTENT -->
+    <div class="tab-content" style="margin-top: 2%;">
+
+        <!-- UNIVERSITIES -->
+        <div class="tab-pane fade show active" id="universities">
+
+            <div class="container">
+            <div class="row">
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="partner-card">
+						<img src="logos/291742436_357533623193281_logo.jpg">
+						<h4>Sanskriti University</h4>
+					</div>
+				</div>
+			</div>
+
+
+			</div>
+        </div>
+
+        <!-- COLLEGES -->
+        <div class="tab-pane fade" id="colleges">
+
+            <div class="container">
+				<div class="row">
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+						<div class="partner-card">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h4>College 1</h4>
+						</div>
+					</div>
+				</div>
+			</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ......Online & Distance -->
+<section class="distance container-fluid">
+    <h2>Online & Distance Education</h2>
+	<p>
+	Explore flexible online and distance learning programs from recognized universities,
+	designed for students and working professionals.
+	</p>
+	<!-- TOGGLE BUTTONS (Bootstrap Pills) -->
+    <ul class="nav nav-pills justify-content-center mb-4">
+        <li class="nav-item">
+            <button class="nav-link active rounded-pill px-4 py-2"
+                data-bs-toggle="pill"
+                data-bs-target="#distance">
+                Distance Education
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link rounded-pill px-4 py-2"
+                data-bs-toggle="pill"
+                data-bs-target="#online">
+                Online Education
+            </button>
+        </li>
+    </ul>
+
+	<!-- SLIDER WRAPPER -->
+    <div class="position-relative">
+
+        <!-- LEFT ARROW -->
+        <button class="arrow left" onclick="scrollSlider(-1)">‹</button>
+
+        <!-- CONTENT -->
+        <div class="tab-content">
+
+            <!-- DISTANCE -->
+            <div class="tab-pane fade show active" id="distance">
+                
+				<div class="slider-wrapper-inner">
+					<div class="slider-track" id="distanceTrack">
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Sanskriti University</h6>
+						</div>
+						
+						<!-- =========== -->
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Noida International University</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Jagran Lakecity University</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Jagran Lakecity University</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Sanskriti University</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Noida International University</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Jagran Lakecity University</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Jagran Lakecity University</h6>
+						</div>
+					</div>
+				</div>
+            </div>
+
+            <!-- ONLINE -->
+            <div class="tab-pane fade" id="online">
+                <div class="slider-wrapper-inner">
+					<div class="slider-track" id="onlineTrack">
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Amity Online</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Manipal Online</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Jain Online</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Amity Online</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Manipal Online</h6>
+						</div>
+						<div class="card-box">
+							<img src="logos/291742436_357533623193281_logo.jpg">
+							<h6>Jain Online</h6>
+						</div>
+					</div>
+				</div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT ARROW -->
+        <button class="arrow right" onclick="scrollSlider(1)">›</button>
+
+    </div>
+	
+</section>
+
+<!-- .........video ....... -->
+<section class="video-section container-fluid py-5 bg-light">
+  <div class="box container text-center">
+
+    <h2 class="section-title fw-bold mb-4">
+      🎥 Check Our Videos
+    </h2>
+		<div class="video-container container py-4">
+  <div class="row g-4">
+
+    <!-- Main Video -->
+    <div class="col-lg-8">
+      
+      <div class="ratio">
+        <iframe id="videoPlayer"
+                src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                title="Video"
+                allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Description (main video ke niche) -->
+	   <h6> efhiueue</h6>
+      <p class="mt-2 mb-0 text-muted small">
+        This video explains important details about our courses and universities.
+      </p>
+
+    </div>
+
+    <!-- Video List -->
+    <div class="col-lg-4">
+      <div class="video-list d-flex flex-column gap-3">
+
+        <div class="video-item d-flex gap-2 p-2 border rounded cursor-pointer"
+             onclick="playVideo('tgbNymZ7vqY')">
+          <img src="https://img.youtube.com/vi/tgbNymZ7vqY/0.jpg"
+               class="img-fluid rounded"
+               style="width:100px;">
+          <div>
+            <h6 class="mb-1">Video Name 1</h6>
+            <p class="mb-0 small text-muted">hjfdisisrgoirgrhi</p>
+          </div>
+        </div>
+
+        <div class="video-item d-flex gap-2 p-2 border rounded"
+             onclick="playVideo('aqz-KE-bpKQ')">
+          <img src="https://img.youtube.com/vi/aqz-KE-bpKQ/0.jpg"
+               class="img-fluid rounded"
+               style="width:100px;">
+          <div>
+            <h6 class="mb-1">Video Name 2</h6>
+          </div>
+        </div>
+
+        <div class="video-item d-flex gap-2 p-2 border rounded"
+             onclick="playVideo('lTTajzrSkCw')">
+          <img src="https://img.youtube.com/vi/lTTajzrSkCw/0.jpg"
+               class="img-fluid rounded"
+               style="width:100px;">
+          <div>
+            <h6 class="mb-1">Video Name 3</h6>
+          </div>
+        </div>
+
+        <div class="video-item d-flex gap-2 p-2 border rounded"
+             onclick="playVideo('kXYiU_JCYtU')">
+          <img src="https://img.youtube.com/vi/kXYiU_JCYtU/0.jpg"
+               class="img-fluid rounded"
+               style="width:100px;">
+          <div>
+            <h6 class="mb-1">Video Name 4</h6>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+	</div> 
+</section>
+
+<!-- .... Education News .... -->
+<section class="education_news_home container-fluid py-5 bg-light">
+	<h2 class="section-title1 fw-bold mb-4 ">
+	  Education News
+	  <button class="btn btn-success rounded-pill px-4 py-2" onclick="btn()"><a href="news_listing.html">(VIEW ALL)</a></button>
+	</h2>
+	<div class="tabs-wrapper1 d-flex flex-wrap justify-content-center gap-3 mb-4">
+
+  <button class="btn bg-dark text-white rounded-pill px-4 py-2 active"
+          data-target="admission">
+    Admission Notification
+  </button>
+
+  <button class="btn bg-dark text-white rounded-pill px-4 py-2"
+          data-target="education">
+    Education News
+  </button>
+
+  <button class="btn bg-dark text-white rounded-pill px-4 py-2"
+          data-target="entranceexam">
+    Entrance Exam Notification
+  </button>
+
+  <button class="btn bg-dark text-white rounded-pill px-4 py-2"
+          data-target="others">
+    Others
+  </button>
+
+</div>
+
+<div id="admission" class="tab-content active">
+
+  <div class="news-grid row g-4">
+			<!-- Left Main News -->
+		<div class="news-main container py-4">
+				<a href="news_listing.html" target="_blank" style="text-decoration: none; color: inherit;">
+				  <img src="images/pngtree-business-people-meet-at-conference-room-picture-image_3091702.jpg" alt="Main News">
+				  <div class="content">
+					<h5>Nalanda Open University updates study materials...</h5>
+					<p>Nalanda Open University is revising and upgrading its Self Learning Materials across disciplines to meet the standards of UGC’s Distance Education Bureau. Additional PG counselling round in state colleges begins soon. Additional PG counselling round in state colleges begins soon.</p>
+				  </div>
+				</a>
+			</div>
+
+			<!-- Right Side News List -->
+			<div class="news-list d-flex flex-column gap-3">
+				<a href="news_listing.html" target="_blank" style="text-decoration: none; color: inherit;">
+				 <div class="news-item d-flex gap-3 p-2 border ">
+					<img src="images/ptna_news.png" alt="News">
+					<div class="text">
+  <h6 class="mb-1 fw-bold">News Title</h6>
+  <p class="mb-0 small text-muted">
+    Short description about the news goes here...
+  </p>
+</div>
+				  </div>
+				</a>
+				<a href="news_listing.html" target="_blank" style="text-decoration: none; color: inherit;">
+					 <div class="news-item d-flex gap-3 p-2 border ">
+					<img src="images/addmission.open.png" alt="News">
+					<div class="text">
+					  <h4>Bihar – Patliputra University</h4>
+					  <p>UG application window extended to Aug 4...</p>
+					</div>
+					</div>
+				</a>
+				<a href="news_listing.html" target="_blank" style="text-decoration: none; color: inherit;">
+				 <div class="news-item d-flex gap-3 p-2 border ">
+					<img src="images/ptna_news.png" alt="News">
+					<div class="text">
+  <h6 class="mb-1 fw-bold">News Title</h6>
+  <p class="mb-0 small text-muted">
+    Short description about the news goes here...
+  </p>
+</div>
+				  </div>
+				</a>
+			</div>
+		</div>
+	</div>
+	<div id="education" class="tab-content">Education</div>
+	<div id="entranceexam" class="tab-content">Entrance Exam Notification</div>
+	<div id="others" class="tab-content">Others</div>
+	
+</section>
+  
+<!-- .......faq -->
+<section class="faq-page-section container-fluid py-5 bg-light">
+  <div class="faq-page container">
+
+    <div class="faq-container">
+
+      <h2 class="faq-heading fw-bold mb-4 text-center">
+        <span class="me-2">❓</span>
+        अक्सर पूछे जाने वाले प्रश्न (FAQ)
+      </h2>
+
+
+			<div class="faq-item">
+			  <div class="faq-question">
+				<span class="faq-number">1</span>
+				<span class="faq-text">What is Read India Books?</span>
+				<span class="faq-toggle">+</span>
+			  </div>
+			  <div class="faq-answer">
+				Read India Books is an online platform providing quality educational and competitive exam books.
+			  </div>
+			</div>
+
+			<div class="faq-item">
+			  <div class="faq-question">
+				<span class="faq-number">2</span>
+				<span class="faq-text">How can I contact support?</span>
+				<span class="faq-toggle">+</span>
+			  </div>
+			  <div class="faq-answer">
+				You can contact our support team via email, phone, or contact form available on our website.
+			  </div>
+			</div>
+
+			<div class="faq-item">
+			  <div class="faq-question">
+				<span class="faq-number">3</span>
+				<span class="faq-text">Do you offer COD?</span>
+				<span class="faq-toggle">+</span>
+			  </div>
+			  <div class="faq-answer">
+				Yes, Cash on Delivery (COD) is available for selected locations.
+			  </div>
+			</div>
+		</div>
+  <div class="ads">
+			<img src="images/channels4_profile.jpg" alt="Advertisement">
+		</div>
+    </div>
+</section>
+
+<!-- ...blog -->
+<section class="blog-section container-fluid py-5">
+  <div class="container">
+           <h2 class="mb-4">Blogs</h2>
+      <div class="row">
+    <!-- LEFT: BLOG POSTS (col-md-8) -->
+            <div class="col-md-8 blog_left_card">
+
+                <div class="blog-card mb-4 shadow-sm">
+                    <img src="images/21fd26bd-9ca4-4e3c-ad1b-c0c5868b6e68.png" class="card-img-top" alt="Blog Image">
+
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">Admission</span>
+
+                        <h4 class="card-title">Top Colleges in India 2025</h4>
+
+                        <p class="card-text">
+                            Best colleges list with admission process The Higher Education Department of Madhya Pradesh has officially started the admission process for the academic year 2025-26 across all undergraduate (UG), postgraduate (PG), diploma, certificate, and online/distance learning programs...
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success btn-sm">
+                            Read More →
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT: SIDEBAR (col-md-4) -->
+            <div class="col-md-4 blog_right_card">
+
+                <div class="card shadow-sm">
+                    <div class="card-body">
+
+                        <h5 class="mb-3">Recent Blogs</h5>
+
+                        <!-- MINI BLOG -->
+                        <div class="d-flex mb-3">
+                            <img src="images/blog2.jpeg" class="me-3 rounded" width="70" height="60" alt="">
+                            <div>
+                                <h6 class="mb-1">Best Career After 12th</h6>
+                                <small class="text-muted">Career</small>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-3">
+                            <img src="images/blog3.jpeg" class="me-3 rounded" width="70" height="60" alt="">
+                            <div>
+                                <h6 class="mb-1">Distance Education Guide</h6>
+                                <small class="text-muted">Courses</small>
+                            </div>
+                        </div>
+
+                        <div class="d-flex">
+                            <img src="images/blog4.jpg" class="me-3 rounded" width="70" height="60" alt="">
+                            <div>
+                                <h6 class="mb-1">Best Career After 12th</h6>
+                                <small class="text-muted">Career</small>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ....Start Your Journey  --> 
+<section class="section-banner ">
+	<div class="journey-banner">
+		<img class="left-img" src="images/graphicImage.png"	alt="Student Left">
+		<div class="banner-content">
+			<div class="icon">🎓</div>
+			<h2>Ready to Start Your Journey?</h2>
+			<p>
+			Join lakhs of students who trust admissionshala<br>
+			for their college and course selection
+			</p>
+			<div class="banner-buttons">
+			<a href="#" class="btn outline">Search Now →</a>
+			<a href="#" class="btn outline">Contact Us →</a>
+			</div>
+		</div>
+		<img class="right-img" src="images/graphicImage2.png" alt="Student Right">
+	</div>
+</section>
+
+<!-- .....button -->
+<button class="back-to-top" onclick="scrollToTop()">▲</button>
+
+<!-- login popup modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- Header -->
+      <div class="modal-header">
+        <h5 class="modal-title">Login / Register</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="📧 Email or Username">
+          </div>
+
+          <div class="mb-3">
+            <input type="password" class="form-control" placeholder="🔒 Password">
+          </div>
+
+          <button class="btn btn-success w-100 rounded-pill py-2" type="submit">
+            Login
+          </button>
+
+          <p class="mt-3 text-center">
+            New User? <a href="#">Register Here</a>
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+ 
+<!-- footer................ --> 
+<footer>
+   <div class="footer-container  text-white py-3 ms-3">
+		<!-- <div class="row"> -->
+  <div class="row g-3 md-3">
+		<!-- footer-col 1 -->
+		<div class="footer-col col-md-3">
+			<div class="logos text-center my-3">
+  <img src="images/img_footer.png" alt="Logo" class="img-fluid">
+</div>
+			<br>
+			<p>
+			Admissionenquiry.com is an admission portal owned by Society for Community 
+			Management &amp; Skill Development Organization and promoted by Kleem edueshop Pvt. Ltd.
+			</p>
+			<div class="social-icons d-flex gap-3 mt-3">
+			<a href="https://facebook.com" target="_blank">
+			<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" width="28">
+			</a>
+			<a href="https://instagram.com" target="_blank">
+			<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" width="28">
+			</a>
+			<a href="https://youtube.com" target="_blank">
+			<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube" width="28">
+			</a>
+		
+			
+		</div>
+			</div>
+				
+      
+		<!-- Useful Links -->
+		<div class="footer-col col-md-3 ms-auto">
+			<h3>Useful Links</h3>
+			<ul>
+			  <li><a href="about.html">About Us</a></li>
+			  <li><a href="#">Our Policy</a></li>
+			  <li><a href="#">Terms & Conditions</a></li>
+			  <li><a href="Franchise.html">Franchise Request</a></li>
+			  <li><a href="#">FAQ</a></li>
+			  <li><a href="downlod.html">Download</a></li>
+			</ul>
+<div class="news-btn ">
+    News Letter
+  </div>
+		</div>
+      <!-- External Links -->
+		<div class="footer-col col-md-3 ms-auto">
+			<h3>Resources</h3>
+			<ul>
+			  <li><a href="#">UGC.in</a></li>
+			  <li><a href="#">NCTE.gov.in</a></li>
+			  <li><a href="#">ReadIndiaBooks.com</a></li>
+			  <li><a href="#">IndiaOnlineEducation</a></li>
+			  <li><a href="#">TestGuruIndia.in</a></li>
+			  <li><a href="#">CMSDO.in</a></li>
+			</ul>
+		</div>
+      
+		<!-- Contact -->
+		<div class="footer-col col-md-3">
+			<h3>Contact Us</h3>
+			<p><strong>Address:</strong> 1/9, Amber Complex, MP Nagar Zone 2, Bhopal 462011</p>
+			<p><strong>Phone:</strong> 0755-3599749, 8510090950</p>
+			<p><strong>Email:</strong> info@admissionenquiry.com</p>
+			<iframe 
+			  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.544676733068!2d77.42666681540072!3d23.23349571306551!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c413d4a4d3b13%3A0x64b6e52db47b30a1!2sAmber%20Complex%2C%20Bhopal!5e0!3m2!1sen!2sin!4v1612189323291!5m2!1sen!2sin"
+			  allowfullscreen="" loading="lazy"></iframe>
+		</div>
+		</div>
+    </div>
+    
+    <div class="footer-bottom">
+      © 2026 Admission Enquiry | All rights reserved.
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- js for Top University & Colloges typeSlider left and right arrow section -->
+<script>
+// SCROLL BUTTONS
+function scrollLeftBtn() {
+    document.getElementById("typeSlider").scrollBy({
+        left: -200,
+        behavior: 'smooth'
+    });
+}
+
+function scrollRightBtn() {
+    document.getElementById("typeSlider").scrollBy({
+        left: 200,
+        behavior: 'smooth'
+    });
+}
+
+// ACTIVE TYPE BUTTON
+document.querySelectorAll('#typeSlider button').forEach(btn => {
+    btn.addEventListener('click', function () {
+        document.querySelectorAll('#typeSlider button').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+    });
+});
+</script>
+
+<!-- js for Online and Distance section -->
+<script>
+
+// Store position separately for each tab
+let positions = {
+    distance: 0,
+    online: 0
+};
+
+// ✅ Get active slider ONLY inside distance section
+function getActiveTrack() {
+
+    const section = document.querySelector('.distance');
+    if (!section) return null;
+
+    let activeTab = section.querySelector('.tab-pane.show.active');
+
+    // fallback (important)
+    if (!activeTab) {
+        activeTab = section.querySelector('.tab-pane.active');
+    }
+
+    if (!activeTab) {
+        console.error("No active tab in distance section");
+        return null;
+    }
+
+    const track = activeTab.querySelector('.slider-track');
+
+    if (!track) {
+        console.error("No slider-track inside:", activeTab.id);
+        return null;
+    }
+
+    return { track, tabId: activeTab.id };
+}
+
+
+// ✅ Arrow Click Function
+function scrollSlider(direction) {
+
+    const result = getActiveTrack();
+    if (!result) return;
+
+    const { track, tabId } = result;
+
+    const cards = track.querySelectorAll('.card-box');
+    if (!cards.length) return;
+
+    const cardWidth = cards[0].offsetWidth + 20; // gap
+    const visibleCards = 4;
+
+    const maxScroll = Math.max(0, (cards.length - visibleCards) * cardWidth);
+
+    positions[tabId] += direction * cardWidth;
+
+    if (positions[tabId] < 0) positions[tabId] = 0;
+    if (positions[tabId] > maxScroll) positions[tabId] = maxScroll;
+
+    track.style.transform = `translateX(-${positions[tabId]}px)`;
+}
+
+
+// ✅ Reset slider when switching tabs
+document.querySelectorAll('.distance [data-bs-toggle="pill"]').forEach(tab => {
+
+    tab.addEventListener('shown.bs.tab', function () {
+
+        const section = document.querySelector('.distance');
+        const activeTab = section.querySelector('.tab-pane.show.active');
+
+        if (!activeTab) return;
+
+        const track = activeTab.querySelector('.slider-track');
+
+        if (track) {
+            track.style.transform = `translateX(0px)`;
+        }
+
+        // reset position for this tab
+        positions[activeTab.id] = 0;
+    });
+
+});
+
+</script>
+
+<!-- js for Education News section -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const section = document.querySelector('.education_news_home');
+
+    const buttons = section.querySelectorAll('.tabs-wrapper1 .btn');
+    const contents = section.querySelectorAll('.tab-content');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', function () {
+
+            // remove active from all buttons
+            buttons.forEach(b => b.classList.remove('active'));
+
+            // hide all content
+            contents.forEach(c => c.classList.remove('active'));
+
+            // activate clicked button
+            this.classList.add('active');
+
+            // show related content
+            const target = this.getAttribute('data-target');
+            const targetDiv = section.querySelector('#' + target);
+
+            if (targetDiv) {
+                targetDiv.classList.add('active');
+            }
+        });
+    });
+
+});
+</script>
+
+<!-- js for FAQs section -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+
+        const question = item.querySelector('.faq-question');
+
+        question.addEventListener('click', function () {
+
+            // Close all others
+            faqItems.forEach(i => {
+                if (i !== item) {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-toggle').innerText = '+';
+                }
+            });
+
+            // Toggle current
+            item.classList.toggle('active');
+
+            const toggleIcon = item.querySelector('.faq-toggle');
+
+            if (item.classList.contains('active')) {
+                toggleIcon.innerText = '−';
+            } else {
+                toggleIcon.innerText = '+';
+            }
+
+        });
+
+    });
+
+});
+</script>
+
+
+</body>
+</html>
